@@ -47,3 +47,5 @@ You can either:
 ```
 
 3. Profit! Just click "Load from Disk" in the in-game settings and you should see your custom flag.
+
+You can also check that it's worked by doing `.\mage_arena_flag_editor.exe read` and checking that the `flag.bmp` is now the same as your `custom_flag.bmp`.
