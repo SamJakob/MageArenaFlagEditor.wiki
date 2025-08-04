@@ -29,16 +29,13 @@ cd $env::USERPROFILE\Downloads\MageArena\
 
 1. Create your flag...
 
-You can either:
-
-  - Create a custom bitmap image (`.bmp`) in a program of your choice
-  - Save it as 100x66 resolution and specify 24-bit color depth.
-  - Save it next to the program as `custom_flag.bmp`
-
-**OR:**
-
-  - Do [steps 1-5 in the above section](#getting-your-custom-flag) to get your existing custom flag,
-  - Then just rename it to `custom_flag.bmp`.
+ - You can either:
+   - Create a custom bitmap image (`.bmp`) in a program of your choice
+   - Save it as 100x66 resolution and specify 24-bit color depth.
+   - Save it next to the program as `custom_flag.bmp`
+ - **OR:**
+   - Do [steps 1-5 in the above section](#getting-your-custom-flag) to get your existing custom flag,
+   - Then just rename it to `custom_flag.bmp`.
 
 2. Write it to the game settings...
 
