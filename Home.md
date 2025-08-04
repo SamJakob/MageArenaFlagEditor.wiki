@@ -2,7 +2,7 @@ Welcome to the MageArenaFlagEditor wiki!
 
 # Getting your custom flag
 
-1. Download the `.exe` and `palette.bmp` from the [latest release on GitHub Releases](https://github.com/SamJakob/MageArenaFlagEditor/releases/latest).
+1. Download the `mage_arena_flag_editor.exe` and `palette.bmp` from the [latest release on GitHub Releases](https://github.com/SamJakob/MageArenaFlagEditor/releases/latest).
 
 2. Place both files in the same folder (e.g., create `MageArena` in your Downloads folder and drag both files in).
 
